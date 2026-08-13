@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:saloon.wtf)",
+      "Bash(curl -sL \"https://saloon.wtf/\" -o /private/tmp/claude-501/-Users-pahwa-Desktop-Projects-Punjabiagyeoye/02b2a80c-edc7-4a4d-989d-9042ec7601d3/scratchpad/saloon.html -A \"Mozilla/5.0\")",
+      "Bash(curl -sL \"https://saloon.wtf/_next/static/chunks/28zgq8tofea6x.css\" -A \"Mozilla/5.0\" -o saloon.css)",
+      "Bash(curl -sL \"https://saloon.wtf/bg.webp\" -A \"Mozilla/5.0\" -o bg.webp)",
+      "Bash(curl -sL \"https://saloon.wtf/logo.svg\" -A \"Mozilla/5.0\" -o logo.svg)",
+      "Bash(sips -s format png bg.webp --out bg.png)",
+      "Bash(sips -Z 800 bg.png --out bg_small.png)",
+      "Bash(node -e \"console.log\\(process.version\\)\")",
+      "Read(//Applications/**)",
+      "Bash(mdfind \"kMDItemCFBundleIdentifier == 'com.google.Chrome'\")",
+      "Bash(sips -g pixelWidth -g pixelHeight /private/tmp/claude-501/-Users-pahwa-Desktop-Projects-Punjabiagyeoye/02b2a80c-edc7-4a4d-989d-9042ec7601d3/scratchpad/mobile.png)",
+      "Bash(node cdp_shot.mjs \"http://localhost:8934/index.html\" ./mobile_real.png 390 844)",
+      "Bash(node cdp_click.mjs \"http://localhost:8934/index.html\" ./playing.png 1280 900)",
+      "Bash(pkill -f \"http.server 8934\")",
+      "Bash(pkill -f \"http.server 8935\")",
+      "Bash(pkill -f \"remote-debugging-port=9333\")",
+      "Bash(rm -f /tmp/debug.html /tmp/styles.css /tmp/app.js /tmp/pind-server.log /tmp/pind-debug-server.log /tmp/dom.html /tmp/measure.js /tmp/chrome-cdp.log)",
+      "WebFetch(domain:claude.ai)",
+      "Bash(python3 -)",
+      "Bash(sips -g pixelWidth -g pixelHeight reference_upload.png)",
+      "Bash(sips -Z 900 reference_upload.png --out reference_small.png)",
+      "Bash(sips -g pixelWidth -g pixelHeight reference_small.png)",
+      "Bash(sips -Z 1000 cover-render.png --out cover-render-preview.png)",
+      "Bash(sips -s format jpeg -s formatOptions 82 cover-render.png --out hero-bg.jpg)",
+      "Bash(sips -s format webp cover-render.png --out hero-bg.webp)",
+      "Bash(sips -Z 900 hero-bg.jpg --out hero-bg-preview.png)",
+      "Bash(node cdp_shot.mjs \"http://localhost:8934/index.html\" ./final_desktop.png 1280 900)",
+      "Bash(node cdp_shot.mjs \"http://localhost:8934/index.html\" ./final_mobile.png 390 844)",
+      "Bash(rm -f /tmp/pind-server.log /tmp/chrome-cdp.log)",
+      "Bash(open \"/Users/pahwa/Desktop/Projects/Punjabiagyeoye/index.html\")"
+    ]
+  }
+}

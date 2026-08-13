@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node cdp_shot.mjs \"http://localhost:8934/index.html\" ./player_fix.png 1280 900)",
+      "Bash(pkill -f \"http.server 8934\")",
+      "Bash(pkill -f \"remote-debugging-port=9333\")",
+      "Bash(rm -f /tmp/pind-server.log /tmp/chrome-cdp.log)",
+      "Bash(python3 -)",
+      "Bash(sips -g pixelWidth -g pixelHeight reference.png)",
+      "Bash(sips -c 220 900 -o reference_player_crop.png reference.png)",
+      "Bash(pip3 install *)",
+      "Bash(python3 -c \"import PIL; print\\('ok'\\)\")"
+    ]
+  }
+}
